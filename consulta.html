@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Consulta de Arremates</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pagina-consulta">
+
+    <main class="caixa-consulta">
+
+        <h1>Leilão da Igreja</h1>
+        <h2>Consulta de Arremates</h2>
+
+        <div class="tabela-responsiva">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Arrematante</th>
+                        <th>CPF</th>
+                        <th>Identificação</th>
+                        <th>Tipo do Animal</th>
+                        <th>Valor</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lista-arremates">
+
+                    <!-- OS REGISTROS SERÃO INSERIDOS PELO JAVASCRIPT -->
+
+                </tbody>
+
+                <tfoot>
+                    <tr class="total-geral">
+                        <td colspan="4">TOTAL GERAL DO LEILÃO</td>
+                        <td id="total-geral">R$ 0,00</td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+        </div>
+
+        <a href="leilao.html" class="botao-navegacao">
+            Voltar ao Registro de Arremates
+        </a>
+
+    </main>
+
+    <footer>
+        Paróquia de Capitão Andrade - MG
+    </footer>
+
+<script src="consulta.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,264 @@
+
+
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dff5e1;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+footer {
+    position: fixed;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #45634a;
+}
+
+/* =========================================
+   PRIMEIRA PÁGINA - LOGIN
+========================================= */
+
+.caixa-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* =========================================
+   SEGUNDA PÁGINA - REGISTRO DE ARREMATES
+========================================= */
+
+body.pagina-leilao {
+    display: block;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.caixa-leilao {
+    background-color: white;
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.caixa-leilao h1,
+.caixa-leilao h2 {
+    font-family: Georgia, serif;
+}
+
+.secao-formulario {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.secao-formulario h3 {
+    font-family: Georgia, serif;
+    color: #13e730;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.secao-formulario label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+}
+
+.secao-formulario input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.caixa-leilao button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.caixa-leilao button:hover {
+    background-color: darkblue;
+}
+
+/* =========================================
+   BOTÃO DE NAVEGAÇÃO
+========================================= */
+
+.botao-navegacao {
+    display: flex;
+    justify-content: center;
+    background-color: #096c8a;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.botao-navegacao:hover {
+    background-color: #0fca31;
+}
+
+/* =========================================
+   TERCEIRA PÁGINA - CONSULTA DE ARREMATES
+========================================= */
+
+body.pagina-consulta {
+    display: block;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.caixa-consulta {
+    background-color: white;
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* TABELA */
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 30px;
+}
+
+.tabela-responsiva table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.tabela-responsiva th,
+.tabela-responsiva td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.tabela-responsiva th {
+    background-color: #45634a;
+    color: white;
+}
+
+/* TOTAL GERAL */
+
+.tabela-responsiva .total-geral td {
+    padding: 15px;
+    font-weight: bold;
+}
+
+/* BOTÃO EDITAR */
+
+.botao-editar {
+    background-color: #45634a;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.botao-editar:hover {
+    background-color: #0fca31;
+}
+
+/* =========================================
+   AJUSTES PARA CELULARES
+========================================= */
+
+@media (max-width: 480px) {
+
+    .caixa-leilao,
+    .caixa-consulta {
+        padding: 20px;
+        margin: 10px auto;
+    }
+
+    body.pagina-leilao,
+    body.pagina-consulta {
+        padding: 10px;
+    }
+
+    .caixa-login {
+        width: calc(100% - 40px);
+    }
+
+}
