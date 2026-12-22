@@ -127,10 +127,20 @@ if (exigeIdentificacao && numeroIdentificacao.trim() === "") {
 
     }
 
+// PEGAR A DATA ATUAL DO ARREMATE
+const hoje = new Date();
+
+const dataArremate = [
+    hoje.getFullYear(),
+    String(hoje.getMonth() + 1).padStart(2, "0"),
+    String(hoje.getDate()).padStart(2, "0")
+].join("-");
+
     // ORGANIZAR OS DADOS DO ARREMATE
 const arremate = {
     idArremate: proximoIdArremate,
     idArrematante: arrematante.id,
+    dataArremate: dataArremate,
     numeroIdentificacao: numeroIdentificacao,
     tipoAnimal: tipoAnimal,
     valor: Number(valor)

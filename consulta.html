@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -20,34 +19,18 @@
 
         <div class="tabela-responsiva">
 
-            <table>
+            <!-- LISTA DE ARREMATANTES E SEUS ARREMATES -->
+            <div id="lista-arremates">
 
-                <thead>
-                    <tr>
-                        <th>Arrematante</th>
-                        <th>CPF</th>
-                        <th>Identificação</th>
-                        <th>Tipo do Animal</th>
-                        <th>Valor</th>
-                        <th>Ação</th>
-                    </tr>
-                </thead>
+                <!-- OS ARREMATANTES SERÃO INSERIDOS PELO JAVASCRIPT -->
 
-                <tbody id="lista-arremates">
+            </div>
 
-                    <!-- OS REGISTROS SERÃO INSERIDOS PELO JAVASCRIPT -->
-
-                </tbody>
-
-                <tfoot>
-                    <tr class="total-geral">
-                        <td colspan="4">TOTAL GERAL DO LEILÃO</td>
-                        <td id="total-geral">R$ 0,00</td>
-                        <td></td>
-                    </tr>
-                </tfoot>
-
-            </table>
+            <!-- TOTAL GERAL DO LEILÃO -->
+            <div class="total-geral">
+                <span>TOTAL GERAL DO LEILÃO</span>
+                <span id="total-geral">R$ 0,00</span>
+            </div>
 
         </div>
 
@@ -61,7 +44,7 @@
         Paróquia de Capitão Andrade - MG
     </footer>
 
-<script src="consulta.js"></script>
+    <script src="consulta.js"></script>
 
 </body>
 </html>
